@@ -48,7 +48,7 @@
 export default {
   name: "SimpleTimer",
   props: {
-    duration: { type: Number, default: 1200 }, // 20 phút mặc định
+    duration: { type: Number, default: 600 }, // 20 phút mặc định
   },
   data() {
     return {
